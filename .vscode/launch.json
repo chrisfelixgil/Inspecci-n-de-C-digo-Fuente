@@ -1,0 +1,18 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Aplicacion1JavaFX (ScreensFramework)",
+      "request": "launch",
+      "mainClass": "screensframework.ScreensFramework",
+      "projectName": "Aplicacion1JavaFX",
+      "classpath": [
+        "${workspaceFolder}/build/classes",
+        "${workspaceFolder}/librerias/postgresql-42.7.7.jar",
+        "${workspaceFolder}/librerias/commons-codec-1.7.jar"
+      ],
+      "preLaunchTask": "compile-javafx"
+    }
+  ]
+}
